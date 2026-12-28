@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,24 records and 3 unique assets,24 records and 3 unique assets,PASS,"wc -l practice-data.csv; wc -l asset-register.csv"
+T02,Missing or empty input,Empty input should be detected,Empty file detected,PASS,"empty-test.csv size check"
+T03,Constraint violation,Invalid asset should be rejected,LAB-99 rejected by validation check,PASS,"Python CSV validation check"
